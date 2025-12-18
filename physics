@@ -1,0 +1,4 @@
+*> Конфигурация физических объектов
+(define mass (10, 20, 30))
+(define velocity (1.5, 2.5, 3.5))
+(define momentum ?(mass))

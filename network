@@ -1,0 +1,7 @@
+*> Конфигурация измерений
+(define voltage (1.2, 3.4, 5.6))
+(define current (0.1, 0.2, 0.3))
+(define power ?(voltage))
+
+
+
